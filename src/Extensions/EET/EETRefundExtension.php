@@ -18,7 +18,7 @@ class EETRefundExtension extends Extension {
 	/**
 	 * @param EETData $data
 	 */
-	function __construct(EETData $data = null) {
+	function __construct(EETData|null $data = null) {
 
 		parent::__construct('eetV3');
 		$this->data = $data;

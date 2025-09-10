@@ -68,7 +68,7 @@ class TestCase
 	 * @param  array  test method parameters (dataprovider bypass)
 	 * @return void
 	 */
-	public function runTest($method, array $args = NULL)
+	public function runTest($method, array|null $args = NULL)
 	{
 		$method = new \ReflectionMethod($this, $method);
 		if (!$method->isPublic()) {
